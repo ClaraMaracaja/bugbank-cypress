@@ -111,8 +111,7 @@ Durante o mapeamento exploratório, foram identificados os seguintes problemas n
 | # | Tipo | Descrição | Severidade |
 |---|---|---|---|
 | B01 | Bug | Transferir com o **valor vazio** ou com **letras** exibe a mensagem técnica interna ``transferValue must be a `number` type, but the final value was: `NaN` `` em vez de uma mensagem amigável ao usuário. | Média |
-| B02 | Regra questionável | O campo **Nome** não é obrigatório no cadastro, mas é usado na saudação da home (*"Olá {nome},"*). | Baixa |
-| B03 | Texto | Erros de português nas mensagens: *"Nao pode transferir pra mesmo conta"* e *"Transferencia realizada com sucesso"* (faltam acentos, e "pra mesmo" deveria ser "para a mesma"). | Baixa |
+| B02 | Texto | Erros de português nas mensagens: *"Nao pode transferir pra mesmo conta"* e *"Transferencia realizada com sucesso"* (faltam acentos, e "pra mesmo" deveria ser "para a mesma"). | Baixa |
 
 > Os testes validam o comportamento **atual** do sistema (as mensagens exatamente como aparecem). Os bugs acima ficam documentados aqui como achados de QA para o time de desenvolvimento.
 
@@ -212,7 +211,7 @@ npx cypress run --spec "cypress/e2e/login/*.cy.js"
 
 ## 🎥 Vídeo de demonstração
 
-▶️ **[Assista ao pitch técnico](COLE_AQUI_O_LINK_DO_VIDEO)**
+▶️ **[Assista ao pitch técnico](https://drive.google.com/file/d/1DHzGjAYoLZqHGQ4bPUK67ZhkaJeAgec-/view?usp=sharing)**
 
 ---
 
